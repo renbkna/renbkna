@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="330" viewBox="0 0 800 165">
+<title>ren · 7,478 contributions · 69 active days · 27 sep – 19 dec 2026</title>
+<desc>Daily GitHub contributions from left to right. Each stroke grows with the square root of the day's count.</desc>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  #slip { animation: slip 8s steps(1,end) infinite }
+  @keyframes slip {
+    0%, 74%, 78% {opacity:0}
+    75% {opacity:.85;transform:translateX(6px)}
+    76% {opacity:.55;transform:translateX(-4px)}
+    77% {opacity:.7;transform:translateX(2px)}
+  }
+}
+@media (max-width: 520px) {
+  #stats { font-size: 19px }
+}
+</style>
+<defs>
+  <clipPath id="fault"><path d="M210 50h240v3H210zM415 76h280v4H415zM340 87h51v3h-51z"/></clipPath>
+  <path id="wave" d="M191 49.3V72.7M198 45.269999999999996V76.73M205 38.760000000000005V83.24M212 48.66V73.34M219 50.32V71.68M226 54.53V67.47M233 54.83V67.17M240 52.28V69.72M247 57.1V64.9M254 61V61M261 54.53V67.47M268 35.94V86.06M275 36.56V85.44M282 29.01V92.99M289 61V61M296 61V61M303 59.05V62.95M310 58.24V63.76M317 20.6V101.4M324 25.67V96.33M331 38.59V83.41M338 61V61M345 61V61M352 61V61M359 59.05V62.95M366 30.59V91.41M373 11.0V111.0M380 61V61M387 61V61M394 61V61M401 61V61M408 61V61M415 39.28V82.72M422 38.59V83.41M429 46.53V75.47M436 48.36V73.64M443 52.28V69.72M450 61V61M457 61V61M464 51.85V70.15M471 34.97V87.03M478 37.35V84.65M485 37.75V84.25M492 36.71V85.28999999999999M499 61V61M506 61V61M513 55.15V66.85M520 32.07V89.93M527 24.560000000000002V97.44M534 41.89V80.11M541 29.97V92.03M548 38.67V83.33M555 56.64V65.36M562 48.980000000000004V73.02M569 36.1V85.9M576 37.75V84.25M583 50.68V71.32M590 55.84V66.16M597 50.86V71.14M604 52.06V69.94M611 30.97V91.03M618 31.55V90.45M625 45.39V76.61M632 54.83V67.17M639 57.62V64.38M646 50.86V71.14M653 51.05V70.95M660 35.72V86.28M667 34.04V87.96000000000001M674 41.489999999999995V80.51M681 45.03V76.97M688 43.769999999999996V78.23M695 45.89V76.11M702 47.63V74.37M709 44.8V77.2M716 48.66V73.34M723 39.19V82.81M730 35.79V86.21000000000001M737 40.730000000000004V81.27M744 41.989999999999995V80.01M751 47.07V74.93M758 46.53V75.47M765 44.33V77.67M772 37.75V84.25" fill="none"/>
+  <linearGradient id="sky" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="8" y2="114">
+    <stop stop-color="#fc00ce"/><stop offset=".25" stop-color="#410bff"/>
+    <stop offset=".42" stop-color="#0876ff"/><stop offset=".5" stop-color="#fff"/>
+    <stop offset=".62" stop-color="#2423f6"/><stop offset=".8" stop-color="#3300ff"/>
+    <stop offset="1" stop-color="#ff3af3"/>
+  </linearGradient>
+  <filter id="bleed" x="-10%" y="-70%" width="120%" height="240%" color-interpolation-filters="sRGB">
+    <feTurbulence baseFrequency=".23 .34" numOctaves="3" seed="41" result="dust"/>
+    <feDisplacementMap in="SourceGraphic" in2="dust" scale="24" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="grain" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency=".45" numOctaves="3" seed="9"/>
+    <feColorMatrix type="saturate" values="0"/>
+    <feComponentTransfer>
+      <feFuncR type="linear" slope="7" intercept="-3"/>
+      <feFuncG type="linear" slope="7" intercept="-3"/>
+      <feFuncB type="linear" slope="7" intercept="-3"/>
+      <feFuncA type="linear" slope="0" intercept=".68"/>
+    </feComponentTransfer>
+    <feBlend in2="SourceGraphic" mode="overlay"/>
+  </filter>
+  <path id="name" d="M22 51L25 83M24 64C27 56 33 48 41 52M56 68C93 58 73 43 61 54C50 66 58 94 82 76M99 50L100 82C101 64 109 51 115 51S123 57 124 81" fill="none" stroke-width="3.3"/>
+</defs>
+<g filter="url(#grain)">
+  <rect width="800" height="165" fill="#060508"/>
+  <path d="M0 96Q64 83 126 86T243 64M5 100Q145 72 105 93T206 54" stroke="#ba88e4" stroke-width=".5" fill="none"/>
+  <path d="M6 30L148 22 137 95 14 102Z" stroke="#4336c4" stroke-width=".4" fill="none" stroke-dasharray="6 3 1 2"/>
+  <g transform="translate(-41 0) scale(1.055 1)">
+  <path d="M191 24H773M191 128H773" stroke="#9691b5" opacity=".52" stroke-dasharray="1 6"/>
+  <path d="M191 129v5m49 -5v3m49 -3v3m49 -3v3m49 -3v3m49 -3v3m49 -3v3m49 -3v3m49 -3v3m49 -3v3m49 -3v3m49 -3v3m42 -3v5" stroke="#9993b5"/>
+  <g transform="translate(0 14) scale(1 1)"><g filter="url(#bleed)">
+    <use xlink:href="#wave" stroke="#2913f0" stroke-width="8" y="-3"/>
+    <use xlink:href="#wave" stroke="#fa0aad" stroke-width="4" x="4" y="6"/>
+    <use xlink:href="#wave" stroke="url(#sky)" stroke-width="6"/>
+  </g>
+  <use xlink:href="#wave" stroke="url(#sky)" stroke-width="4.3"/>
+  <use xlink:href="#wave" stroke="#fffcff" opacity=".8" stroke-width=".75"/>
+  <g fill="none" stroke-width=".65">
+    <path d="M151 64Q178 61 271 61H783" stroke="#c5e1ff"/>
+    <path d="M319 50Q397 96 462 57T295 75Q390 55 358 38L352 88 365 23 363 80 350 32 358 95 370 64Q491 42 580 63" stroke="#fff" opacity=".87"/>
+    <path d="M596 79Q738 37 663 65T786 37L732 62 772 32 716 77" stroke="#ff29cd"/>
+  </g>
+  </g>
+  <g id="slip" opacity="0" clip-path="url(#fault)">
+    <path d="M190 35H780V97H190Z" fill="#050411"/>
+    <use xlink:href="#wave" transform="translate(0 14) scale(1 1)" stroke="url(#sky)" stroke-width="6"/>
+  </g>
+  </g>
+  <use xlink:href="#name" x="1.5" y=".7" stroke="#df1caa"/>
+  <use xlink:href="#name" x="-1" stroke="#2241fd"/>
+  <use xlink:href="#name" stroke="#f8f6ff"/>
+</g>
+<g transform="translate(-41 0) scale(1.055 1)"><path d="M373 28V12h10" stroke="#ff54cc" fill="none"/><circle cx="373" cy="28" r="2.6" fill="#ff54cc"/><text x="388" y="16" text-anchor="start" font-size="12" font-family="monospace" fill="#ff8cd8">peak · 23 oct / 657</text></g>
+<text x="25" y="110" font-size="11" letter-spacing="3" fill="#a69ec0" font-family="monospace">12 weeks</text>
+<g id="stats" fill="#aaa9be" font-family="monospace" font-size="13">
+ <text x="21" y="152"><tspan fill="#dddcea">7,478</tspan> contributions · <tspan fill="#dddcea">69</tspan> active days</text>
+ <text x="780" y="152" text-anchor="end">27 sep – 19 dec 2026</text>
+</g></svg>

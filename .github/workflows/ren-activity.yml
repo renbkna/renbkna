@@ -1,0 +1,33 @@
+name: Profile activity
+on:
+  schedule:
+    - cron: '27 9 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  chart:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Render twelve full weeks from GitHub
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          QUERY: |
+            query($login:String!) {
+              user(login:$login) { contributionsCollection {
+                contributionCalendar { weeks { contributionDays { date contributionCount } } }
+              } }
+            }
+        run: |
+          gh api graphql -f login="$GITHUB_REPOSITORY_OWNER" -f query="$QUERY" | python3 .github/activity.py > "$RUNNER_TEMP/chart.svg"
+          mv "$RUNNER_TEMP/chart.svg" assets/activity.svg
+      - name: Update the chart if it changed
+        run: |
+          git add assets/activity.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update profile activity"
+          git push

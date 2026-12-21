@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="194" height="72" viewBox="0 0 97 36">
+<title>Python</title><defs><filter id="ink" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".48" numOctaves="3" seed="8"/>
+<feColorMatrix type="saturate" values="0"/>
+<feComponentTransfer>
+<feFuncR type="linear" slope="7" intercept="-3"/>
+<feFuncG type="linear" slope="7" intercept="-3"/>
+<feFuncB type="linear" slope="7" intercept="-3"/>
+<feFuncA type="linear" slope="0" intercept=".57"/>
+</feComponentTransfer>
+<feComposite in2="SourceGraphic" operator="atop"/>
+<feBlend in2="SourceGraphic" mode="overlay"/>
+</filter></defs>
+<g filter="url(#ink)">
+<path d="M0 2H97V34H0Z" fill="#080810"/>
+<path d="M0 31h24l-4 3H0Z" fill="#b9acff"/>
+<g transform="translate(7 6)" fill="currentColor" color="#b9acff"><path fill-rule="evenodd" id="p" d="M6 6V3Q6 0 12 0T18 3V9Q18 11 15 11H9Q5 11 5 15V18H3Q0 18 0 12T3 7H12V6ZM9 2a1.2 1.2 0 1 0 .1 0Z"/><use href="#p" transform="rotate(180 12 12)"/></g>
+</g>
+<text fill="#f3efff" x="37" y="23" font-size="13" font-family="monospace">Python</text>
+</svg>
